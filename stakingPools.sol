@@ -897,7 +897,7 @@ contract StakingRewardsFactory is Ownable {
             stakingTokens.length > 0,
             "StakingRewardsFactory::notifyRewardAmounts: called before any deploys"
         );
-        for (uint256 i = 0; i < stakingTokens.length; i++) {
+        for (uint256 i = 0; i < stakingTokens.length; ++i) {
             notifyRewardAmount(stakingTokens[i]);
         }
     }
